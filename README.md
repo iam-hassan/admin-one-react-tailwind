@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@justboil](https://github.com/justboil) in [justboil/admin-one-react-tailwind](https://github.com/justboil/admin-one-react-tailwind).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # [Admin One &mdash; Free React Tailwind 4.x Admin Dashboard with dark mode](https://justboil.me/tailwind-admin-templates/free-react-dashboard/)
 
 [![version](https://img.shields.io/github/v/release/justboil/admin-one-react-tailwind)](https://justboil.me/tailwind-admin-templates/free-react-dashboard/)  [![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://justboil.me/tailwind-admin-templates/free-react-dashboard/)
